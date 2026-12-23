@@ -1,6 +1,6 @@
 <div align="center">
   <div>
-    <img src="./header.svg" alt="Eki Zulfar Rachman Banner" width="800" />
+    <img src="./header.svg" alt="Muhamma Effan Choirunanda Banner" width="800" />
   </div>
   <br/>
   <div >
