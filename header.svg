@@ -82,11 +82,13 @@
           font-size: 14px;
         }
       </style>
+
       <div class="header-container">
         <h1 class="name">Muhammad Effan Choirunanda</h1>
         <div class="subtitle">
           <span class="rocket">🚀</span> Building Modern Digital Interfaces &amp; Interactive Experiences <span class="rocket">🚀</span>
         </div>
+
         <div class="badges-wrapper">
           <div class="cyber-badge">
             <div class="icon-box">{}</div>
