@@ -1,7 +1,7 @@
 <div align="center">
   <!-- HEADER UTAMA -->
   <div>
-    <img src="./header.svg" alt="Muhammad Effan Choirunanda Banner" width="500" />
+    <img src="./header.svg?v=2" alt="Muhammad Effan Choirunanda Banner" width="850" style="max-width: 100%; height: auto;" />
   </div>
   <br/>
   <br/>
